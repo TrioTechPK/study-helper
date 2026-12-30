@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHelper - 10th Class Quiz & Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>StudyHelper AI</h1>
+    <p class="subtitle">Built by Three Brothers in Islamabad</p>
+
+    <label for="notesInput">Paste your 10th-class notes below:</label>
+    <textarea id="notesInput" rows="6">Simple Harmonic Motion (SHM) occurs when the net force is directly proportional to the displacement from the mean position and is always directed towards the mean position.
+A simple pendulum consists of a small heavy bob suspended by a light inextensible string.
+Time period is the time required to complete one vibration.</textarea>
+
+    <div class="buttons">
+      <button onclick="generateFlashcards()">Make Flashcards</button>
+      <button onclick="generateQuiz()" class="secondary">Make Practice Quiz</button>
+    </div>
+
+    <div id="outputArea" class="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
